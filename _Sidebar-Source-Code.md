@@ -8,5 +8,8 @@
 - [[src/database/Database.java]]
 - [[library_system.sql]]
 
+- Book 클래스 데이터베이스 연동
+- [[Main.java]]
+
 </div>
 </details>
