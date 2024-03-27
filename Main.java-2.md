@@ -39,5 +39,5 @@ public class Main {
     }
 }
 ```
-**책 목록 조회**와 **책 이름 검색** 실행 결과
+### **책 목록 조회**와 **책 이름 검색** 실행 결과
 ![image](https://github.com/FastCampus-BE-8th-Group7/LibraryManager/assets/75062110/546837af-d618-4070-9dc6-2c475a85f822)
