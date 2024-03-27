@@ -10,6 +10,7 @@
 
 - Book 클래스 데이터베이스 연동
 - [[Main.java 2]]
+- [[library_system.sql 2]]
 
 </div>
 </details>
